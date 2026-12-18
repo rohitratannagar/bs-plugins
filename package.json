@@ -1,0 +1,13 @@
+{
+  "name": "bs-plugin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Custom Backstage plugins (frontend + backend)",
+  "license": "Apache-2.0",
+  "workspaces": [
+    "plugins/*"
+  ],
+  "devDependencies": {
+    "@backstage/cli": "^0.37.0"
+  }
+}
